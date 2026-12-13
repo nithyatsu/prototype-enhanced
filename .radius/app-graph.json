@@ -1,12 +1,12 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-13T01:57:20.157736163Z",
+    "generatedAt": "2026-12-13T15:48:53.906608355Z",
     "radiusCliVersion": "ff86843",
     "sourceFiles": [
       "app.bicep"
     ],
     "sourceHash": "sha256:73e962faf5dd6c440ab1c6341ace7e8fb983f4f20cf02efe484acfdb16f26c2e",
-    "gitCommit": "239f3ba573fb753c565c128408bbb61efdbc2e61"
+    "gitCommit": "8d8f605c024c1f07b57d1829bfb33f0be57e9f87"
   },
   "resources": [
     {
